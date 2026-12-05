@@ -38,7 +38,7 @@ export default function Dashboard() {
     );
   }
 
-  // Logika penentuan warna kartu Risiko
+  // Logika penentuan warna kartu Risiko Ahmad Faliansyah
   const getRiskColors = (status: string) => {
     if (status === "High") return { bg: "bg-red-50", text: "text-red-500" };
     if (status === "Medium")
